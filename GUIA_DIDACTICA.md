@@ -1,0 +1,65 @@
+# Guía didáctica: Alpine AutoInstalador C20
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Objetivo
+
+Aprender a usar `generar_inventario.sh` paso a paso, entender qué hace cada opción y saber comprobar el resultado.
+
+## Antes de empezar
+
+Restaurador semiautomático de aplicaciones para Alpine Linux a partir del software instalado en un equipo de origen (Ubuntu 26.04 XFCE en este repositorio). No depende del entorno de escritorio: funciona con XFCE, GNOME, Plasma, LXQt, Wayland, terminal pura o sin servidor gráfico.
+
+## Paso 1. Preparar el entorno
+
+```bash
+git clone https://github.com/BENDER35/alpine-autoinst-c20.git
+cd alpine-autoinst-c20
+chmod +x generar_inventario.sh
+```
+
+## Paso 2. Probar sin efectos
+
+Ejecuta primero el modo de ayuda o simulación (si existe) y lee la salida:
+
+```bash
+./generar_inventario.sh --help
+```
+
+## Paso 3. Ejecutar un caso real
+
+```bash
+./instalar.sh --plan
+sudo ./instalar.sh --apply --perfil minimo --gui no
+sudo ./instalar.sh --apply --perfil estandar --gui auto
+sudo ./instalar.sh --apply --perfil completo --gui si --de xfce4 --edge
+origen | original | paquete_alpine | categoria | nivel | gui | repo | kib | alternativas | notas
+```
+
+## Paso 4. Verificar
+
+- Revisa los archivos generados y la salida por terminal.
+- Comprueba que no se han modificado archivos inesperados con `git status`.
+- Si algo falla, vuelve a ejecutar con `--help` y revisa los requisitos.
+
+## Ejercicios propuestos
+
+1. Ejecuta el script con cada opción principal y anota la diferencia.
+2. Cambia un parámetro y explica cómo cambia el resultado.
+3. Restaura el estado inicial con `git checkout -- .`.
+
+## Solución de problemas
+
+| Síntoma | Acción |
+|---|---|
+| `Permission denied` | `chmod +x generar_inventario.sh` |
+| Falta un módulo de Python | `python3 -m pip install <módulo>` |
+| El espejo no sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosario
+
+- **script**: archivo con instrucciones para automatizar una tarea.
+- **espejo**: copia idéntica del repositorio en otra plataforma.
+- **dry-run**: simulación que no modifica nada.
+
+Para más contexto: Restaurador semiautomático de aplicaciones para Alpine Linux a partir del software instalado en un equipo de origen (Ubuntu 26.04 XFCE en este repositorio). No depende del entorno de escritorio: funciona con XFCE, GNOME, Plasma, LXQt, Wayland, terminal pura o sin servidor gráfico..

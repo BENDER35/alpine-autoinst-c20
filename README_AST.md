@@ -1,0 +1,54 @@
+# Alpine AutoInstalador C20
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentación en castellán, inglés y bable/asturianu.
+
+## Descripción
+
+Restaurador semiautomático de aplicaciones pa Alpine Linux a partir del software instalado en un equipo de origen (Ubuntu 26.04 XFCE en esti repositoriu). non depende del entorno de escritorio: funciona con XFCE, GNOME, Plasma, LXQt, Wayland, terminal pura o sin servidor gráfico.
+
+## Ficheros principales
+
+- `generar_inventario.sh`
+- `instalar.sh`
+
+
+## Requisitos
+
+- Git y un terminal con Bash (Linux, macOS o WSL).
+- Python 3 o PowerShell, según el script.
+- Permisos d’execución: `chmod +x *.sh`.
+
+## Instalación
+
+```bash
+git clone https://github.com/BENDER35/alpine-autoinst-c20.git
+cd alpine-autoinst-c20
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usu
+
+```bash
+./instalar.sh --plan
+sudo ./instalar.sh --apply --perfil minimo --gui no
+sudo ./instalar.sh --apply --perfil estandar --gui auto
+sudo ./instalar.sh --apply --perfil completo --gui si --de xfce4 --edge
+origen | original | paquete_alpine | categoria | nivel | gui | repo | kib | alternativas | notas
+```
+
+Usa siempres `--help` pa ver les opciones reales.
+
+## Espeyu automáticu
+
+Sincronización bidireccional GitHub ↔ GitLab con GitHub Actions y GitLab CI. Los tokens guárden(se) como secretos (`GITLAB_TOKEN` en GitHub, `GH_TOKEN` en GitLab).
+
+- GitHub: `BENDER35/alpine-autoinst-c20`
+- GitLab: `BENDER_5000/alpine-autoinst-c20`
+
+Pa forzar una sincronización manual, executa `scripts/mirror-to-gitlab.sh` o `scripts/mirror-to-github.sh`.
+
+## Llicencia
+
+Mira el ficheru `LICENSE` del repositoriu.
