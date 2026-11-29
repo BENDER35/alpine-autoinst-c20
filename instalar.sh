@@ -301,31 +301,36 @@ while IFS=$(printf '\t') read -r orig original pkg cat nivel _gui repo kib alt _
     delta=$kib
 
     if [ "$modo_calculo" = "apk" ]; then
-        if ! apk search -x --quiet "$pkg" >/dev/null 2>&1; then
-            estado="no-disponible"
-            if [ -n "$alt" ]; then
-                viejo_IFS=$IFS
-                IFS=';'
-                for cand in $alt; do
-                    [ -z "$cand" ] && continue
-                    if apk search -x --quiet "$cand" >/dev/null 2>&1; then
-                        nombre="$cand"; estado="sustituido"; break
-                    fi
-                done
-                IFS=$viejo_IFS
-            fi
-            if [ "$estado" = "no-disponible" ]; then
-                printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$orig" "$original" "$pkg" "$cat" "$repo" "$alt" >> "$TMP/no_disponibles.tsv"
-                continue
-            fi
+        valor="NO_DISPONIBLE"
+        if apk search -x --quiet "$pkg" >/dev/null 2>&1; then
+            valor=$(simular_kib "$pkg")
         fi
-        valor=$(simular_kib "$nombre")
+        # Se prueba una alternativa si el paquete no existe O si sus
+        # dependencias no se pueden resolver (paquete roto en el indice).
+        if [ "$valor" = "NO_DISPONIBLE" ] && [ -n "$alt" ]; then
+            viejo_IFS=$IFS
+            IFS=';'
+            for cand in $alt; do
+                [ -z "$cand" ] && continue
+                if apk search -x --quiet "$cand" >/dev/null 2>&1; then
+                    valor_cand=$(simular_kib "$cand")
+                    if [ "$valor_cand" != "NO_DISPONIBLE" ]; then
+                        nombre="$cand"; estado="sustituido"; valor=$valor_cand
+                        break
+                    fi
+                fi
+            done
+            IFS=$viejo_IFS
+        fi
         if [ "$valor" = "NO_DISPONIBLE" ]; then
             printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$orig" "$original" "$pkg" "$cat" "$repo" "$alt" >> "$TMP/no_disponibles.tsv"
             continue
         fi
         delta=$valor
     fi
+
+    # Una alternativa puede coincidir con otro paquete ya seleccionado.
+    grep -q "^${nombre}[[:space:]]" "$TMP/plan.tsv" && continue
 
     if [ $((ACUM_KIB + delta)) -le "$DISCO_UTIL_KIB" ]; then
         ACUM_KIB=$((ACUM_KIB + delta))

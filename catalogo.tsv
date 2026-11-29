@@ -103,7 +103,7 @@ apt	midori	firefox-esr	red	3	si	community	274295	firefox-esr
 flatpak	org.gnome.Epiphany	epiphany	red	3	si	community	6218	firefox-esr	
 flatpak	net.waterfox.waterfox	firefox-esr	red	3	si	community	274295	librewolf	
 snap	thunderbird	thunderbird	red	2	si	community	274858		
-snap	telegram-desktop	telegram-desktop	red	2	si	community	110906		
+snap	telegram-desktop	telegram-desktop	red	2	si	community	110906	mautrix-telegram;chromium	
 apt	signal-desktop	signal-desktop	red	2	si	edge/testing	173799		
 apt	discord	mautrix-discord	red	2	si	community	17540		
 apt	element-desktop	element-web	red	2	si	community	77916		
