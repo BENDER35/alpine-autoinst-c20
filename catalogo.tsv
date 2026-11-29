@@ -1,0 +1,250 @@
+apt	coreutils	coreutils	base	1	no	main	1125		
+apt	bash	bash	base	1	no	main	1344		
+apt	ca-certificates	ca-certificates	base	1	no	main	207		
+apt	curl	curl	red	1	no	main	278		
+apt	wget	wget	red	1	no	main	407		
+apt	git	git	base	1	no	main	6867		
+apt	jq	jq	base	1	no	main	343		
+apt	ripgrep	ripgrep	base	1	no	community	3170		
+apt	htop	htop	base	1	no	main	307		
+apt	btop	btop	base	1	no	community	1808		
+apt	ncdu	ncdu	base	1	no	main	70		
+apt	rsync	rsync	red	1	no	main	444		
+apt	7zip	7zip	base	1	no	main	1746		
+apt	unzip	unzip	base	1	no	main	244		
+apt	zip	zip	base	1	no	main	372		
+apt	unrar	unrar-free	base	1	no	edge/testing	46		
+apt	unar	unzip	base	1	no	main	244		
+apt	arj	arj	base	1	no	edge/testing	296		
+apt	lzop	lzop	base	1	no	community	58		
+apt	xz-utils	xz	base	1	no	main	162		
+apt	zstd	zstd	base	1	no	main	287		
+apt	bzip2	bzip2	base	1	no	main	322		
+apt	file	file	base	1	no	main	26		
+apt	findutils	findutils	base	1	no	main	260		
+apt	diffutils	diffutils	base	1	no	main	272		
+apt	grep	grep	base	1	no	main	158		
+apt	gawk	gawk	base	1	no	main	709		
+apt	patch	patch	base	1	no	main	126		
+apt	bc	bc	base	1	no	main	120		
+apt	dialog	dialog	base	1	no	main	190		
+apt	util-linux	util-linux	base	1	no	main	0		
+apt	kmod	kmod	base	1	no	main	130		
+apt	lsof	lsof	base	1	no	main	259		
+apt	shadow	shadow	base	1	no	community	1183		
+apt	sudo	sudo	base	1	no	community	1754		
+apt	openssh-server	openssh	red	1	no	main	214		
+apt	openssh-client	openssh	red	1	no	main	214		
+apt	openssl	openssl	red	1	no	main	801		
+apt	gnupg	gnupg	seguridad	1	no	main	0		
+apt	python3	python3	desarrollo	1	no	main	23348		
+apt	python3-pip	py3-pip	desarrollo	1	no	main	5443		
+apt	lua5.4	lua5.4	desarrollo	1	no	main	159		
+apt	perl	perl	desarrollo	1	no	main	39314		
+apt	tar	tar	base	1	no	main	399		
+apt	gzip	gzip	base	1	no	main	127		
+apt	make	make	desarrollo	1	no	main	222		
+apt	build-essential	build-base	desarrollo	1	no	main	0		
+apt	cmake	cmake	desarrollo	1	no	main	59378		
+apt	ninja-build	ninja-build	desarrollo	1	no	community	338		
+apt	pkg-config	pkgconf	desarrollo	1	no	main	141		
+apt	ffmpeg	ffmpeg	multimedia	1	no	community	624		
+apt	httrack	httrack	red	2	no	edge/testing	2867		
+apt	lynx	lynx	red	2	no	main	1505		
+apt	w3m	w3m	red	2	no	community	1466		
+apt	elinks	elinks	red	2	no	main	1078		
+apt	aria2	aria2	red	2	no	community	2018		
+apt	speedtest-cli	speedtest-cli	red	2	no	community	82		
+apt	samba	samba	red	2	no	main	0		
+apt	smbclient	samba-client	red	2	no	main	2535		
+apt	cifs-utils	cifs-utils	red	2	no	main	109		
+apt	wpasupplicant	wpa_supplicant	red	2	no	main	4074		
+apt	docker-ce	docker	virtualizacion	2	no	community	0		
+apt	docker-compose-plugin	docker-cli-compose	virtualizacion	2	no	community	33508		
+apt	containerd.io	containerd	virtualizacion	2	no	community	51667		
+apt	podman	podman	virtualizacion	2	no	community	51834		
+apt	fail2ban	fail2ban	seguridad	2	no	main	878		
+apt	tor	tor	seguridad	2	no	community	29805		
+apt	wl-clipboard	wl-clipboard	escritorio	2	no	community	77		
+apt	fastfetch	fastfetch	base	2	no	community	2213		
+apt	lm-sensors	lm-sensors	base	2	no	main	60		
+apt	pciutils	pciutils	base	2	no	main	176		
+apt	usbutils	usbutils	base	2	no	main	203		
+apt	parted	parted	sistemas	2	no	main	494		
+apt	e2fsprogs	e2fsprogs	sistemas	2	no	main	387		
+apt	btrfs-progs	btrfs-progs	sistemas	2	no	main	1588		
+apt	dosfstools	dosfstools	sistemas	2	no	main	162		
+apt	efibootmgr	efibootmgr	sistemas	2	no	main	61		
+apt	nodejs	nodejs	desarrollo	2	no	main	51071		
+apt	npm	npm	desarrollo	2	no	community	7686		
+apt	php-cli	php81	desarrollo	2	no	edge/testing	8197		
+apt	ruby-full	ruby	desarrollo	2	no	main	15		
+apt	golang-go	go	desarrollo	2	no	community	182087		
+apt	default-jdk	openjdk21-jdk	desarrollo	2	no	community	10988	openjdk17-jdk;openjdk8-jdk	
+apt	maven	maven	desarrollo	2	no	community	9990		
+apt	gradle	gradle	desarrollo	2	no	community	148524		
+apt	aspell-es	aspell-es	oficina	2	no	edge/testing	1484		
+apt	hunspell-es	hunspell-es-ar	oficina	2	no	community	858		
+apt	wspanish	hunspell-es-ar	oficina	2	no	community	858		
+apt	fonts-liberation	font-liberation	oficina	2	no	main	4263		
+apt	fonts-noto-color-emoji	font-noto-emoji	oficina	2	no	community	10423		
+apt	fonts-unifont	font-unifont	oficina	2	no	main	50433		
+apt	fonts-wqy-zenhei	font-noto-cjk	oficina	2	no	community	90941		
+apt	debootstrap	debootstrap	sistemas	2	no	main	205		
+apt	fdisk	util-linux	sistemas	2	no	main	0		
+apt	gtk-common-themes	adwaita-icon-theme	escritorio	2	si	community	12908		
+snap	firefox	firefox-esr	red	2	si	community	274295	chromium	
+apt	brave-browser	chromium	red	2	si	community	329884	brave-browser	
+apt	google-chrome-stable	chromium	red	2	si	community	329884	google-chrome	
+apt	opera-stable	chromium	red	2	si	community	329884	opera	
+apt	microsoft-edge-stable	chromium	red	2	si	community	329884	microsoft-edge	
+apt	librewolf	librewolf	red	2	si	community	287250	firefox-esr	
+apt	midori	firefox-esr	red	3	si	community	274295	firefox-esr	
+flatpak	org.gnome.Epiphany	epiphany	red	3	si	community	6218	firefox-esr	
+flatpak	net.waterfox.waterfox	firefox-esr	red	3	si	community	274295	librewolf	
+snap	thunderbird	thunderbird	red	2	si	community	274858		
+snap	telegram-desktop	telegram-desktop	red	2	si	community	110906		
+apt	signal-desktop	signal-desktop	red	2	si	edge/testing	173799		
+apt	discord	mautrix-discord	red	2	si	community	17540		
+apt	element-desktop	element-web	red	2	si	community	77916		
+apt	rustdesk	rustdesk-server	red	2	si	edge/testing	5260	anydesk;teamviewer	
+apt	anydesk	rustdesk-server	red	2	si	edge/testing	5260	anydesk	
+apt	teamviewer	rustdesk-server	red	2	si	edge/testing	5260	teamviewer	
+apt	filezilla	filezilla	red	2	si	community	5621		
+apt	amule	-	red	2	si	ninguno	0	transmission	Nombre no resolvido en los indices oficiales
+apt	torbrowser-launcher	tor	seguridad	2	no	community	29805	torbrowser-launcher	
+snap	ncspot	ncspot	multimedia	3	no	community	8188	spotify	
+apt	spotify-client	spotify-player	multimedia	3	si	edge/testing	13435	ncspot	
+flatpak	org.jdownloader.JDownloader	yt-dlp	red	3	si	community	0	yt-dlp	
+apt	open-video-downloader	yt-dlp	red	2	no	community	0		
+flatpak	io.github.aandrew_me.ytdn	yt-dlp	red	2	no	community	0		
+apt	vlc	vlc	multimedia	2	si	community	14230	mpv	
+apt	calibre	calibre	oficina	2	si	edge/testing	117495		
+apt	gimp	gimp	multimedia	2	si	community	63818		
+apt	gimp-help-es	gimp	multimedia	2	si	community	63818		
+apt	abiword	abiword	oficina	2	si	community	17668		
+apt	gnumeric	gnumeric	oficina	2	si	community	8119		
+apt	gnumeric-plugins-extra	gnumeric	oficina	2	si	community	8119		
+apt	libreoffice-common	libreoffice	oficina	2	si	community	0		
+apt	libreoffice-help-es	libreoffice-lang-es	oficina	2	si	community	4227		
+apt	libreoffice-l10n-es	libreoffice-lang-es	oficina	2	si	community	4227		
+apt	keepassxc	keepassxc	seguridad	2	si	community	8536		
+apt	seahorse	seahorse	seguridad	3	si	community	1073		
+apt	bleachbit	-	sistemas	3	si	ninguno	0		Nombre no resolvido en los indices oficiales
+apt	timeshift	timeshift	sistemas	3	si	edge/testing	1010		
+apt	topgrade	topgrade	sistemas	3	no	community	5441		
+apt	hardinfo	hardinfo2	sistemas	3	si	edge/testing	9239		
+apt	cpu-x	cpu-x	sistemas	3	si	edge/testing	3170		
+apt	gparted	gparted	sistemas	3	si	community	1380		
+apt	variety	feh	escritorio	3	si	community	218		
+apt	grim	grim	escritorio	3	no	community	38		
+apt	slurp	slurp	escritorio	3	no	community	38		
+apt	swaylock	swaylock	escritorio	3	no	community	64		
+apt	swayidle	swayidle	escritorio	3	no	community	30		
+apt	swaybg	swaybg	escritorio	3	no	community	30		
+apt	wlr-randr	wlr-randr	escritorio	3	no	community	22		
+apt	xwayland	xwayland	escritorio	3	no	community	1697		
+apt	xvfb	xvfb-run	escritorio	3	no	community	5	xvfb	
+apt	cage	cage	escritorio	3	no	community	54		
+apt	labwc	labwc	escritorio	3	no	community	459		
+apt	xdg-desktop-portal-wlr	xdg-desktop-portal-wlr	escritorio	3	no	community	82		
+snap	ffmpeg-2404	ffmpeg	multimedia	1	no	community	624		
+apt	obs-studio	obs-studio	multimedia	3	si	community	22819		
+apt	audacity	audacity	multimedia	3	si	community	24774		
+flatpak	org.audacityteam.Audacity	audacity	multimedia	3	si	community	24774		
+flatpak	com.github.PintaProject.Pinta	pinta	multimedia	3	si	community	18706		
+flatpak	eu.scarpetta.PDFMixTool	qpdf	oficina	3	si	community	32		
+apt	pdftk-java	qpdf	oficina	3	no	community	32	qpdf	
+apt	xpdf	xpdf	oficina	3	si	community	1752		
+flatpak	com.github.tchx84.Flatseal	flatseal	sistemas	3	si	edge/testing	239		
+flatpak	io.gitlab.adhami3310.Impression	gimp	oficina	3	si	community	63818	gimp	
+flatpak	com.github.vikdevelop.SaveDesktop	rsync	escritorio	3	si	main	444		
+flatpak	com.github.vkohaupt.vokoscreenNG	ffmpeg	multimedia	3	si	community	624		
+apt	kazam	ffmpeg	multimedia	3	si	community	624		
+flatpak	org.gnome.Snapshot	snapshot	multimedia	3	si	community	2375		
+flatpak	org.gnome.Weather	gnome-weather	escritorio	3	si	community	377		
+flatpak	org.gnome.NetworkDisplays	gnome-network-displays	red	3	si	edge/testing	250		
+apt	kdeconnect	kdeconnect	red	3	si	community	6536		
+apt	pidgin	pidgin	red	3	si	community	2316		
+flatpak	im.pidgin.Pidgin	pidgin	red	3	si	community	2316		
+flatpak	com.stremio.Stremio	chromium	multimedia	3	si	community	329884	chromium	
+flatpak	com.usebottles.bottles	winetricks	juegos	3	si	edge/testing	849	wine	
+flatpak	com.heroicgameslauncher.hgl	lutris	juegos	3	si	edge/testing	2767	lutris	
+flatpak	net.lutris.Lutris	lutris	juegos	3	si	edge/testing	2767		
+flatpak	net.davidotek.pupgui2	winetricks	juegos	3	si	edge/testing	849		
+flatpak	com.github.Matoking.protontricks	winetricks	juegos	3	si	edge/testing	849		
+apt	winetricks	winetricks	juegos	3	no	edge/testing	849		
+apt	winehq-devel	wine	juegos	3	no	community	428269		
+apt	steam-launcher	lutris	juegos	3	si	edge/testing	2767		
+apt	dosbox	dosbox-staging	juegos	3	si	community	13780		
+flatpak	com.dosbox_x.DOSBox-X	dosbox-staging	juegos	3	si	community	13780	dosbox-x	
+apt	chocolate-doom	chocolate-doom	juegos	3	si	edge/testing	4032		
+apt	gzdoom	gzdoom	juegos	3	si	community	27665		
+apt	zandronum	gzdoom	juegos	3	si	community	27665		
+apt	ecwolf	-	juegos	3	si	ninguno	0		Nombre no resolvido en los indices oficiales
+apt	openarena	-	juegos	3	si	ninguno	0		Nombre no resolvido en los indices oficiales
+flatpak	net.cubers.assault.AssaultCube	gzdoom	juegos	3	si	community	27665		
+flatpak	org.alienarena.alienarena	gzdoom	juegos	3	si	community	27665		
+flatpak	info.urbanterror.UrbanTerror	gzdoom	juegos	3	si	community	27665		
+flatpak	org.freeciv.qt	freeciv	juegos	3	si	community	981		
+flatpak	org.DolphinEmu.dolphin-emu	dolphin-emu	juegos	3	si	community	55176		
+apt	mupen64plus-qt	mupen64plus	juegos	3	si	community	4812		
+apt	mednaffe	mednaffe	juegos	3	si	community	2971		
+flatpak	net._86box._86Box	dosbox-staging	juegos	3	si	community	13780	dosbox	
+flatpak	io.github.lavenderdotpet.LibreQuake	quakespasm	juegos	3	si	edge/testing	1318		
+apt	qemu-system	qemu	virtualizacion	3	no	community	17017		
+apt	qemu-user	qemu	virtualizacion	3	no	community	17017		
+apt	qemu-utils	qemu-img	virtualizacion	3	no	community	9527		
+apt	virt-manager	virt-manager	virtualizacion	3	si	community	2165		
+apt	gnome-boxes	virt-manager	virtualizacion	3	si	community	2165		
+apt	virtualbox	virtualbox-guest-additions	virtualizacion	3	si	community	1406		
+apt	vagrant	-	virtualizacion	3	no	ninguno	0		Sin paquete oficial en apk; usar alternativa o web
+apt	packer	-	virtualizacion	3	no	ninguno	0		Sin paquete oficial en apk; usar alternativa o web
+apt	waydroid	waydroid	virtualizacion	3	no	community	371		
+snap	distrobuilder	distrobuilder	virtualizacion	3	no	community	20738		
+apt	live-build	debootstrap	sistemas	3	no	main	205		
+apt	mmdebstrap	debootstrap	sistemas	3	no	main	205		
+apt	python3-simple-cdd	debootstrap	sistemas	3	no	main	205		
+apt	quickemu	quickemu	virtualizacion	3	no	edge/testing	269		
+apt	docker-buildx-plugin	docker-cli-buildx	virtualizacion	3	no	community	73402		
+apt	rustc	rust	desarrollo	3	no	main	207078		
+apt	cargo	cargo	desarrollo	3	no	main	22870		
+apt	rustfmt	rustfmt	desarrollo	3	no	main	5145		
+apt	clang	clang16	desarrollo	3	no	community	510		
+apt	llvm	llvm	desarrollo	3	no	main	0		
+apt	lld	llvm16	desarrollo	3	no	community	138999		
+apt	gcc-arm-none-eabi	-	desarrollo	3	no	ninguno	0		Sin paquete oficial en apk; usar alternativa o web
+apt	mingw-w64	mingw-w64-gcc	desarrollo	3	no	community	282131		
+apt	gdb	gdb	desarrollo	3	no	main	11889		
+apt	valgrind	valgrind	desarrollo	3	no	main	94136		
+apt	pahole	pahole	desarrollo	3	no	main	627		
+apt	dwarves	-	desarrollo	3	no	ninguno	0		Sin paquete oficial en apk; usar alternativa o web
+apt	mono-devel	mono-dev	desarrollo	3	no	community	998		
+apt	dotnet-sdk-10.0	mono-dev	desarrollo	3	no	community	998	powershell	
+apt	python3-dev	python3-dev	desarrollo	3	no	main	103516		
+apt	linux-headers	linux-headers	desarrollo	3	no	main	7085		
+apt	dkms	-	desarrollo	3	no	ninguno	0		Sin paquete oficial en apk; usar alternativa o web
+apt	asciidoc	asciidoc	desarrollo	3	no	main	838		
+apt	xmlto	xmlto	desarrollo	3	no	main	73		
+apt	intltool	intltool	desarrollo	3	no	community	137		
+apt	gettext	gettext	desarrollo	3	no	main	14874		
+apt	texlive-latex-extra	texlive	oficina	3	no	community	13256		
+apt	tesseract-ocr-spa	tesseract-ocr-data-spa	oficina	3	no	community	17828		
+apt	hyphen-es	-	oficina	3	no	ninguno	0		Sin paquete oficial en apk; usar alternativa o web
+apt	mythes-es	-	oficina	3	no	ninguno	0		Sin paquete oficial en apk; usar alternativa o web
+apt	adb	android-tools	desarrollo	3	no	community	0		
+apt	fastboot	android-tools	desarrollo	3	no	community	0		
+apt	flashrom	flashrom	sistemas	3	no	community	922		
+apt	device-tree-compiler	dtc	desarrollo	3	no	main	222		
+apt	cgpt	cgpt	sistemas	3	no	community	62		
+apt	u-boot-tools	u-boot-tools	sistemas	3	no	main	1598	u-boot-tools	
+apt	zerofree	zerofree	sistemas	3	no	community	13		
+apt	bmap-tools	-	sistemas	3	no	ninguno	0		Nombre no resolvido en los indices oficiales
+apt	reaver	reaver-wps-fork-t6x	seguridad	3	no	edge/testing	1584		
+apt	aircrack-ng	aircrack-ng	seguridad	3	no	community	1918		
+apt	wifite	aircrack-ng	seguridad	3	no	community	1918		
+apt	wireshark	wireshark	seguridad	3	si	community	17006		
+apt	cloudflare-warp	wireguard-tools	red	2	no	main	0		
+apt	realvnc-vnc-viewer	tigervnc	red	3	si	community	2714		
+apt	realvnc-vnc-server	tigervnc	red	3	no	community	2714		
+apt	weylus	chromium	red	3	si	community	329884		

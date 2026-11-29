@@ -1,0 +1,45 @@
+name: Mirror a GitLab
+
+# GitHub -> GitLab. El sentido inverso lo hace .gitlab-ci.yml.
+# No hay bucle: un push con el mismo commit no genera commits nuevos.
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    name: Sincronizar con GitLab
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar con historial completo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar identidad
+        run: |
+          git config user.name "Mirror Bot"
+          git config user.email "mirror@example.invalid"
+
+      - name: Empujar a GitLab
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          GITLAB_REPO: ${{ vars.GITLAB_REPO || 'BENDER_5000/alpine-autoinst-c20' }}
+        run: |
+          if [ -z "$GITLAB_TOKEN" ]; then
+            echo "Falta el secreto GITLAB_TOKEN" >&2
+            exit 1
+          fi
+          BRANCH="${GITHUB_REF_NAME}"
+          URL="https://oauth2:${GITLAB_TOKEN}@gitlab.com/${GITLAB_REPO}.git"
+          git remote remove gitlab 2>/dev/null || true
+          git remote add gitlab "$URL"
+          git push --force "gitlab" "HEAD:refs/heads/${BRANCH}"
+          echo "Sincronizado GitHub -> GitLab (${BRANCH})"

@@ -1,0 +1,5 @@
+instalacion.log
+informe_instalacion.txt
+*.bak.*
+*.apk
+.DS_Store
