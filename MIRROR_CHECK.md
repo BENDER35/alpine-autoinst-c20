@@ -16,3 +16,5 @@ Esti ficheru sirve pa comprobar la sincronización bidireicional.
 - GitLab → GitHub: `.gitlab-ci.yml`
 
 Primera comprobación: 2026-11-29.
+
+Segunda comprobacion (GitLab -> GitHub): 2026-11-29.
