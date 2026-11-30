@@ -63,3 +63,9 @@ origen | original | paquete_alpine | categoria | nivel | gui | repo | kib | alte
 - **dry-run**: simulación que nun cambia nada.
 
 Pa más contestu: Restaurador semiautomático de aplicaciones para Alpine Linux a partir del software instalado en un equipo de origen (Ubuntu 26.04 XFCE en este repositorio). No depende del entorno de escritorio: funciona con XFCE, GNOME, Plasma, LXQt, Wayland, terminal pura o sin servidor gráfico..
+
+## Apéndiz: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaya dende la distro Ubuntu.
+2. Pa sincronizar espeyos dende PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y executa’l `.ps1` correspondiente en `scripts/`.
+3. Comprueba’l resultáu con `git status` y `git ls-remote` en dambes plataformes.
