@@ -1,4 +1,9 @@
-# Alpine AutoInstalador C20
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_autoinst_alp_C20
+- GitLab: https://gitlab.com/BENDER_5000/sc_autoinst_alp_C20
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Restaurador semiautomático de aplicaciones para **Alpine Linux** a partir del software instalado en un equipo de origen (Ubuntu 26.04 XFCE en este repositorio). No depende del entorno de escritorio: funciona con XFCE, GNOME, Plasma, LXQt, Wayland, terminal pura o sin servidor gráfico.
 
