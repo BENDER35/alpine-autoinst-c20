@@ -3,3 +3,4 @@ informe_instalacion.txt
 *.bak.*
 *.apk
 .DS_Store
+!android/alpine-autoinst-c20.apk
